@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="A clean, responsive calculator with keyboard support and calculation history.">
+  <title>Calc — Minimal Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Calc home"><span class="brand-mark">c</span><span>calc<span class="brand-dot">.</span></span></a>
+      <span class="top-note">SIMPLE BY DESIGN</span>
+    </header>
+    <section class="workspace" aria-label="Calculator">
+      <div class="intro">
+        <p class="eyebrow">EVERYDAY MATH, SIMPLIFIED</p>
+        <h1>Make it<br><span>add up.</span></h1>
+        <p class="subhead">A little space to think clearly.</p>
+      </div>
+      <section class="calculator" aria-label="Calculator keypad">
+        <div class="calc-head"><span>STANDARD</span><button id="historyToggle" class="history-toggle" aria-label="Toggle history" title="History">↺ <span>History</span></button></div>
+        <div class="display" aria-live="polite">
+          <div id="expression" class="expression">0</div>
+          <div id="result" class="result">0</div>
+        </div>
+        <div class="keys" id="keys">
+          <button class="key utility" data-action="clear">AC</button>
+          <button class="key utility" data-action="sign">±</button>
+          <button class="key utility" data-action="percent">%</button>
+          <button class="key operator" data-op="/">÷</button>
+          <button class="key" data-number="7">7</button><button class="key" data-number="8">8</button><button class="key" data-number="9">9</button><button class="key operator" data-op="*">×</button>
+          <button class="key" data-number="4">4</button><button class="key" data-number="5">5</button><button class="key" data-number="6">6</button><button class="key operator" data-op="-">−</button>
+          <button class="key" data-number="1">1</button><button class="key" data-number="2">2</button><button class="key" data-number="3">3</button><button class="key operator" data-op="+">+</button>
+          <button class="key utility" data-action="backspace" aria-label="Backspace">⌫</button><button class="key" data-number="0">0</button><button class="key" data-action="decimal">.</button><button class="key equals" data-action="equals">=</button>
+        </div>
+        <div class="calc-foot"><span>⌨ KEYBOARD ENABLED</span><span>MADE FOR CLARITY</span></div>
+      </section>
+      <aside class="history-panel" id="historyPanel" aria-label="Calculation history" hidden>
+        <div class="history-title"><h2>History</h2><button id="clearHistory" class="clear-history">Clear</button></div>
+        <div id="historyList" class="history-list"><p class="empty-history">Your calculations will appear here.</p></div>
+      </aside>
+    </section>
+    <footer><span>CALC © 2026</span><span>NO ADS. NO CLUTTER. JUST MATH.</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
